@@ -25,7 +25,7 @@ better constrained models within the region of sensitivity of the considered spe
 representation induced by the VQ-VAE helps accelerate the inversion by compressing the length of 
 the Stokes profiles and model atmospheres. Additionally, it helps regularize the solution by 
 reducing the chances of obtaining unphysical models. As a final and crucial advantage, 
-the method described in this paper provides the generative nature of our model, which naturally yields an estimate of the uncertainty in the solution.}
+the method described in this paper provides the generative nature of our model, which naturally yields an estimate of the uncertainty in the solution.
 
 ## Training data and model weights
 Although you can use the code provided in this repository for
