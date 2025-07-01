@@ -1,5 +1,4 @@
-# NETSIS (Neural translation for Stokes inversion and synthesis)
-
+# SENTIS (SEmantic Neural Translation for the Inversion of Stokes profiles)
 
 ## Introduction
 The physical conditions in stellar atmospheres, such as temperature, velocity, and magnetic fields, 
